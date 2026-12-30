@@ -1,0 +1,187 @@
+sheet,column,meaning
+BPL_final,match_id,Cricsheet match number
+BPL_final,season,Season label
+BPL_final,match_no,"League match number, empty for stage matches"
+BPL_final,stage,"Stage name, empty for league matches"
+BPL_final,date,Match date
+BPL_final,venue,Venue name as in the source
+BPL_final,venue_id,Venue identifier
+BPL_final,team1,First listed team
+BPL_final,team1_id,Its identifier
+BPL_final,team2,Second listed team
+BPL_final,team2_id,Its identifier
+BPL_final,toss_winner,Team that won the toss
+BPL_final,toss_winner_id,Its identifier
+BPL_final,toss_decision,bat or field
+BPL_final,winner,"Winning team, empty if tied"
+BPL_final,winner_id,Its identifier
+BPL_final,result_type,"runs, wickets or tie"
+BPL_final,margin,Winning margin in the unit of result_type
+BPL_final,dls_applied,1 if the target was revised
+BPL_final,target_runs,Runs needed by the chasing side
+BPL_final,target_overs,Overs allowed in the chase
+BPL_final,super_over,1 if a super over was played
+BPL_final,super_over_winner,Super over winner
+BPL_final,super_over_winner_id,Its identifier
+BPL_final,player_of_match,Player of the match
+BPL_final,player_of_match_id,Player identifier
+BPL_final,umpire1,Umpire1 name
+BPL_final,umpire1_id,Official identifier for umpire1
+BPL_final,umpire2,Umpire2 name
+BPL_final,umpire2_id,Official identifier for umpire2
+BPL_final,tv_umpire,Tv umpire name
+BPL_final,tv_umpire_id,Official identifier for tv_umpire
+BPL_final,reserve_umpire,Reserve umpire name
+BPL_final,reserve_umpire_id,Official identifier for reserve_umpire
+BPL_final,match_referee,Match referee name
+BPL_final,match_referee_id,Official identifier for match_referee
+BPL_final,match_source_file,Source JSON file
+BPL_final,json_data_version,Source format version
+BPL_final,json_created,Source file creation date
+BPL_final,json_revision,Source revision number
+BPL_final,match_data_quality_flag,Match quality flag
+BPL_final,validation_status,"Result of build checks, with notes"
+BPL_final,venue_city,City of the venue
+BPL_final,venue_avg_first_innings_score,"Mean first-innings total at the venue, all seasons"
+BPL_final,venue_avg_second_innings_score,"Mean second-innings total at the venue, all seasons"
+BPL_final,wx_observation_time,Date and averaging window
+BPL_final,wx_weather_condition,Sky description
+BPL_final,wx_temperature_c,"Air temperature, degrees C"
+BPL_final,wx_humidity_pct,"Relative humidity, percent"
+BPL_final,wx_dew_point_c,"Dew point, degrees C"
+BPL_final,wx_dew_spread_c,Temperature minus dew point
+BPL_final,wx_wind_speed_kmh,"Wind speed, km/h"
+BPL_final,wx_wind_dir_deg,"Wind direction, degrees"
+BPL_final,wx_cloud_cover_pct,"Cloud cover, percent"
+BPL_final,wx_precipitation_mm,"Rain, mm"
+BPL_final,wx_weather_source,Name of the weather source
+BPL_final,pitch_condition,Label computed from run rate
+BPL_final,pitch_match_run_rate,"Runs per over, super over excluded"
+BPL_final,venue_pitch_profile,Text summary of published views on the venue
+BPL_final,pitch_condition_basis,Rule used for the label
+BPL_final,season_format_overs,Overs per innings
+BPL_final,season_powerplay_overs,Powerplay length
+BPL_final,season_num_teams,Teams in the season
+BPL_final,season_matches_in_files,Matches of the season in the data
+BPL_final,innings,"Innings number, above 2 in a super over"
+BPL_final,over,Over number from 1
+BPL_final,ball,Ball label within the over
+BPL_final,ball_seq,Order of delivery within the innings
+BPL_final,is_super_over,1 for super over balls
+BPL_final,batting_team,Team batting
+BPL_final,batter,Striker
+BPL_final,batter_id,Striker identifier
+BPL_final,bowler,Bowler
+BPL_final,bowler_id,Bowler identifier
+BPL_final,non_striker,Other batter
+BPL_final,non_striker_id,Identifier of the other batter
+BPL_final,runs_batter,Runs off the bat
+BPL_final,extras,Extra runs
+BPL_final,extra_type,Kind of extra
+BPL_final,total_runs,Runs on the delivery
+BPL_final,is_legal_delivery,0 for wides and no-balls
+BPL_final,is_wicket,1 if a wicket fell
+BPL_final,wicket_type,Kind of dismissal
+BPL_final,player_out,Dismissed batter
+BPL_final,player_out_id,Identifier of dismissed batter
+BPL_final,fielders,Fielders involved
+BPL_final,fielder_ids,Fielder identifiers
+BPL_final,powerplay_flag,"1 in a powerplay, empty in super overs"
+BPL_final,phase,"PP, middle or death"
+BPL_final,is_boundary,1 for a boundary four or six
+BPL_final,boundary_type,4 or 6
+BPL_final,is_dot,1 if no run was scored
+BPL_final,cum_runs,Innings runs before the ball
+BPL_final,cum_wickets,Innings wickets before the ball
+BPL_final,balls_remaining,Legal balls left before the ball
+BPL_final,target_runs_remaining,"Runs still needed, chases only"
+BPL_final,req_run_rate,"Required runs per over, chases only"
+BPL_final,curr_run_rate,Runs per over so far
+BPL_final,batter_runs_so_far,Striker runs before the ball
+BPL_final,batter_balls_so_far,Striker balls before the ball
+BPL_final,bowler_balls_so_far,Bowler balls before the ball
+BPL_final,bowler_runs_so_far,Bowler runs before the ball
+BPL_final,review_by,Team that asked for a review
+BPL_final,review_batter,Batter under review
+BPL_final,review_decision,Outcome of the review
+BPL_final,review_umpire,Umpire whose call was reviewed
+BPL_final,review_type,Kind of review
+BPL_final,review_umpires_call,1 if the umpire call stood
+BPL_final,non_boundary,1 if a four or six was run and not a boundary
+BPL_final,replacement,Player replacement note
+BPL_final,delivery_data_quality_flag,Delivery quality flag
+BPL_final,batter_first_bpl_season,First season of the striker in the data
+BPL_final,batter_last_bpl_season,Last season of the striker in the data
+BPL_final,bowler_first_bpl_season,First season of the bowler in the data
+BPL_final,bowler_last_bpl_season,Last season of the bowler in the data
+BPL_final,batting_team_id,Identifier of the batting team
+BPL_final,batter_season_matches_played,Matches of the striker in that season
+BPL_final,edition_year,Calendar year in which the season ended
+BPL_final,image_count,Photographs linked to the match
+BPL_final,image_folder,Folder of those photographs
+images,image_id,Photograph identifier
+images,match_id,"Linked match, may be empty"
+images,match,Teams and date as text
+images,season,Season label
+images,edition_year,Year the season ended
+images,tournament,Tournament shown
+images,folder_year,Year of the source folder
+images,match_no,Match number in the folder name
+images,team_code_1,First short team code
+images,team_code_2,Second short team code
+images,serial_no,Number in the index
+images,caption,Caption text
+images,caption_source,Index file or file name
+images,caption_note,Note on the caption
+images,link_method,How the match was found
+images,link_note,Why a link is missing
+images,players_found,Players matched in the caption
+images,image_path,Path inside the archive
+images,original_path,Path in the source folders
+images,width_px,Width in pixels
+images,height_px,Height in pixels
+images,size_kb,File size in kB
+image_players,image_id,Photograph identifier
+image_players,match_id,Linked match
+image_players,player_id,Player identifier
+image_players,player_name,Name in the data
+image_players,matched_text,Words found in the caption
+image_players,method,Matching rule used
+image_players,confidence,high or medium
+pitch_report,edition_year,Calendar year
+pitch_report,season,Season label
+pitch_report,held,1 if a tournament was held
+pitch_report,edition_no,Edition number
+pitch_report,edition_window,Months played
+pitch_report,status_note,Why no tournament was held
+pitch_report,venues_listed,Venues named in the report
+pitch_report,typical_condition,Typical pitch condition
+pitch_report,par_range,Expected scores as text
+pitch_report,bounce_and_batting,Note on bounce and batting
+pitch_report,report_note,Short comment
+pitch_report,season_matches_in_data,Matches in the data
+pitch_report_venues,edition_year,Calendar year
+pitch_report_venues,venue_in_report,Venue name in the report
+pitch_report_venues,city,City
+pitch_report_venues,venue_id,Venue identifier
+pitch_report_venues,par_low,Lower end of expected score
+pitch_report_venues,par_high,Upper end of expected score
+pitch_report_venues,par_basis,Level at which the range was given
+pitch_report_venues,actual_mean_first_innings,Observed mean first-innings total
+pitch_report_venues,matches_used,Matches in that mean
+pitch_report_venues,actual_vs_range,inside or below
+pitch_report_venues,venue_match_note,Note on matching the venue
+venues,venue_id,Venue identifier
+venues,venue,Venue name
+venues,venue_city,City
+venues,venue_avg_first_innings_score,Mean first-innings total
+venues,venue_avg_second_innings_score,Mean second-innings total
+teams,team_id,Team identifier
+teams,team,Team name
+players,player_id,Player identifier
+players,name,Name
+players,first_bpl_season,First season in the data
+players,last_bpl_season,Last season in the data
+officials,official_id,Official identifier
+officials,name,Name
+officials,role,Roles held

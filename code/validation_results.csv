@@ -1,0 +1,20 @@
+check,tested,failed
+Runs off the bat plus extras equal total runs,111232,0
+"No repeated key (match, innings, ball sequence)",111232,0
+No innings with more than ten wickets,944,0
+Legal balls within the 20-over limit,944,0
+Winning margin agrees with the deliveries,463,1
+Target equals first-innings total plus one,466,0
+All eight numeric weather fields present,3752,0
+Humidity and cloud cover between 0 and 100,938,0
+Rain not negative,469,0
+Dew point not above air temperature,469,0
+Dew spread equals temperature minus dew point (0.11 tolerance),469,0
+Pitch label agrees with stored run rate,469,0
+Stored run rate agrees with deliveries (0.05 tolerance),469,0
+Season match counts agree,12,0
+"Every batter, bowler and non-striker id in players",541,0
+Every linked photo points to a match,453,0
+Every photo path exists in the archive,485,0
+Linked photo season equals match season,453,0
+Image count per match agrees with images sheet,469,0
